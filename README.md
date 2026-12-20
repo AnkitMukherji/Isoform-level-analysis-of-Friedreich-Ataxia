@@ -2,7 +2,7 @@
 
 **Status: project scaffold; analysis implementation has not yet been committed.**
 
-This repository is a workspace for isoform-level analysis in Friedreich ataxia (FRDA). An isoform is an alternative RNA transcript produced from a gene, for example through different splice junctions or transcript ends. Studying transcripts separately can address questions that gene-level expression summaries cannot resolve. The repository title establishes this intended focus; the current files do not specify a study design or implement a transcript-analysis method.
+This repository is a workspace for isoform-level analysis in Friedreich ataxia (FRDA). An isoform is an alternative RNA transcript produced from a gene, for example through different splice junctions or transcript ends. Studying transcripts separately can address questions that gene-level expression summaries cannot resolve. The current biological focus is **FXN isoform diversity across blood, cardiac and neural datasets in FRDA**. This extends earlier gene-level blood and cardiomyocyte transcriptomic work. This scope describes ongoing research; the current files do not document the full study design or implement a transcript-analysis method.
 
 ## Contents
 
