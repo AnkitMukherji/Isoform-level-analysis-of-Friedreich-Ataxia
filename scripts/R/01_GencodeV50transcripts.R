@@ -1,11 +1,13 @@
 install.packages(c("ggplot2", "dplyr", "readr"))
 install.packages("readr")
+
+renv::install(c("bioc::GenomicRanges", "bioc::GenomeInfoDb", "bioc::S4Vectors"))
+renv::install("dzhang32/ggtranscript")
+
+
 library(readr)
 library(magrittr)
 library(ggplot2)
-install.packages("devtools")
-devtools::install_github("dzhang32/ggtranscript")
-BiocManager::install(c('S4Vectors', 'GenomeInfoDb'))
 library(ggtranscript)
 
 
